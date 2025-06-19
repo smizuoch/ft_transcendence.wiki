@@ -1,0 +1,1 @@
+https://deepwiki.com/smizuoch/ft_transcendence/3.4-npc-system
